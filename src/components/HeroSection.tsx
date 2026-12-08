@@ -65,7 +65,7 @@ const HeroSection = () => {
                 <img
                   src={AVATAR_URL}
                   alt="Mohammad Amin Dadgar"
-                  className="h-14 w-14 rounded-full border border-border object-cover"
+                  className="h-14 w-14 rounded-lg border border-border object-contain"
                 />
                 <div>
                   <p className="label-mono">Freelance AI Engineer</p>
